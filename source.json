@@ -20,12 +20,22 @@
       "localizedDescription": "Natív Swift + SwiftUI StreamHub kliens iPhone-ra és iPad-re: filmek, sorozatok, HLS/Direct videólejátszó, PWA-hű fotórács és idővonal, felhős fájlkezelő, audiólejátszó, torrentek és admin eszközök.",
       "iconURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/AppIcon.png",
       "tintColor": "#00ADB5",
-      "version": "0.0.25-beta",
+      "version": "0.0.26-beta",
       "versionDate": "2026-12-20",
-      "versionDescription": "StreamHub v0.0.25-beta: Lapozható 4-filmes Hero sáv, átlátszó ragadós galéria fejléc, sima fotó hero-animáció és képen húzható lapozás",
-      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.25-beta.ipa",
-      "size": 3072306,
+      "versionDescription": "StreamHub v0.0.26-beta: Adaptív iPad Master-Detail Letöltések, középre igazított 4+1 Liquid Glass menüsáv és javított Fotók albumkártyák (cardBorder fix)",
+      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.26-beta.ipa",
+      "size": 3251512,
       "versions": [
+        {
+          "version": "0.0.26-beta",
+          "buildVersion": "26",
+          "date": "2026-12-20",
+          "localizedDescription": "StreamHub v0.0.26-beta: Adaptív iPad Master-Detail Letöltések, középre igazított 4+1 Liquid Glass menüsáv és javított Fotók albumkártyák (cardBorder fix)",
+          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.26-beta.ipa",
+          "size": 3251512,
+          "sha256": "16252800c426f10995e4ed2963f3975a3f33ea055d1932b506cce816f38af088",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.25-beta",
           "buildVersion": "25",
@@ -65,16 +75,6 @@
           "size": 2655782,
           "sha256": "da6e1d475f630f9ee4bd4b3c4f7f327f15cec468ae7fb3b99734af31e7b9a001",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.21",
-          "buildVersion": "21",
-          "date": "2026-12-20",
-          "localizedDescription": "StreamHub v0.0.21: Rename generic Label parameter to MenuLabel in MovieDetailView",
-          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.21.ipa",
-          "size": 2643559,
-          "sha256": "7aa22a658b2f54b462601af9b3aea66f650660b465b6a46795fd706ebb63c818",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -89,6 +89,15 @@
     }
   ],
   "news": [
+    {
+      "identifier": "streamhub-v0.0.26-beta",
+      "title": "StreamHub v0.0.26-beta megjelent",
+      "caption": "StreamHub v0.0.26-beta: Adaptív iPad Master-Detail Letöltések, középre igazított 4+1 Liquid Glass menüsáv és javított Fotók albumkártyák (cardBorder fix)",
+      "date": "2026-12-20",
+      "tintColor": "#00ADB5",
+      "appID": "com.streamhub.app",
+      "notify": true
+    },
     {
       "identifier": "streamhub-v0.0.25-beta",
       "title": "StreamHub v0.0.25-beta megjelent",
