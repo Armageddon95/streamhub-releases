@@ -20,12 +20,22 @@
       "localizedDescription": "Natív Swift + SwiftUI StreamHub kliens iPhone-ra és iPad-re: filmek, sorozatok, HLS/Direct videólejátszó, PWA-hű fotórács és idővonal, felhős fájlkezelő, audiólejátszó, torrentek és admin eszközök.",
       "iconURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/AppIcon.png",
       "tintColor": "#00ADB5",
-      "version": "0.0.28-beta",
+      "version": "0.0.29-beta",
       "versionDate": "2026-12-20",
-      "versionDescription": "StreamHub v0.0.28-beta: Natív iOS Offline letöltés és lejátszás, tárhelykezelő a Beállításokban, kompakt MediaDetailView gombok és 16:9 epizódok",
-      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.28-beta.ipa",
-      "size": 3527418,
+      "versionDescription": "StreamHub v0.0.29-beta: Offline letöltés javítása (nyers /stream végpont, szigorú >=1 MB és MIME validáció, redirect auth, automatikus sérült fájl takarítás)",
+      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.29-beta.ipa",
+      "size": 3575273,
       "versions": [
+        {
+          "version": "0.0.29-beta",
+          "buildVersion": "29",
+          "date": "2026-12-20",
+          "localizedDescription": "StreamHub v0.0.29-beta: Offline letöltés javítása (nyers /stream végpont, szigorú >=1 MB és MIME validáció, redirect auth, automatikus sérült fájl takarítás)",
+          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.29-beta.ipa",
+          "size": 3575273,
+          "sha256": "7dec17acf5ea540d5a6782df3ee114b5237d1544c594d67e29e3d5fbcf63eb79",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.28-beta",
           "buildVersion": "28",
@@ -65,16 +75,6 @@
           "size": 3072306,
           "sha256": "24c0ae6bc8f57faadab5a22d083b3adb9884512bc7dbe6d0db25464ac2acfb4c",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.24-beta",
-          "buildVersion": "24",
-          "date": "2026-12-20",
-          "localizedDescription": "StreamHub v0.0.24-beta: Teljes Stitch OLED & Liquid Glass redesign (4+1 navigáció, új Filmek/Fotók/Fájlok/Letöltések/Lejátszó HUD)",
-          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.24-beta.ipa",
-          "size": 3006264,
-          "sha256": "fbbd678d4f4fd80ec7e837ce5c0a609c41219fe5b48c9aa6a7445e229f7a665e",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -89,6 +89,15 @@
     }
   ],
   "news": [
+    {
+      "identifier": "streamhub-v0.0.29-beta",
+      "title": "StreamHub v0.0.29-beta megjelent",
+      "caption": "StreamHub v0.0.29-beta: Offline letöltés javítása (nyers /stream végpont, szigorú >=1 MB és MIME validáció, redirect auth, automatikus sérült fájl takarítás)",
+      "date": "2026-12-20",
+      "tintColor": "#00ADB5",
+      "appID": "com.streamhub.app",
+      "notify": true
+    },
     {
       "identifier": "streamhub-v0.0.28-beta",
       "title": "StreamHub v0.0.28-beta megjelent",
