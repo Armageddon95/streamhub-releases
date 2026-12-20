@@ -22,7 +22,7 @@
       "tintColor": "#00ADB5",
       "version": "0.0.20",
       "versionDate": "2026-12-20",
-      "versionDescription": "PWA-hű 1:1 fotórács, nagyobb iPad filmadatlap és teljes Dark Glass felület.",
+      "versionDescription": "Add automated SideStore source.json release feed publishing",
       "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.20.ipa",
       "size": 2482944,
       "versions": [
@@ -30,10 +30,10 @@
           "version": "0.0.20",
           "buildVersion": "20",
           "date": "2026-12-20",
-          "localizedDescription": "PWA-hű 1:1 fotórács, nagyobb iPad filmadatlap és teljes Dark Glass felület.",
+          "localizedDescription": "Add automated SideStore source.json release feed publishing",
           "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.20.ipa",
           "size": 2482944,
-          "sha256": "78094ce7d9bc3ebad9400ced0bc2c849e35f134c0bfd16d2df1acf5150a64439",
+          "sha256": "7c2680359de8753ce3c1920d0e3167d03c6633dc6e3c805d40edf54b2fd6e7a7",
           "minOSVersion": "17.0"
         }
       ],
@@ -52,7 +52,7 @@
     {
       "identifier": "streamhub-v0.0.20",
       "title": "StreamHub v0.0.20 megjelent",
-      "caption": "PWA-hű 1:1 fotórács, nagyobb iPad filmadatlap és teljes Dark Glass felület.",
+      "caption": "Add automated SideStore source.json release feed publishing",
       "date": "2026-12-20",
       "tintColor": "#00ADB5",
       "appID": "com.streamhub.app",
