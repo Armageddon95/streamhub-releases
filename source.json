@@ -20,12 +20,22 @@
       "localizedDescription": "Natív Swift + SwiftUI StreamHub kliens iPhone-ra és iPad-re: filmek, sorozatok, HLS/Direct videólejátszó, PWA-hű fotórács és idővonal, felhős fájlkezelő, audiólejátszó, torrentek és admin eszközök.",
       "iconURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/AppIcon.png",
       "tintColor": "#00ADB5",
-      "version": "0.0.24-beta",
+      "version": "0.0.25-beta",
       "versionDate": "2026-12-20",
-      "versionDescription": "StreamHub v0.0.24-beta: Teljes Stitch OLED & Liquid Glass redesign (4+1 navigáció, új Filmek/Fotók/Fájlok/Letöltések/Lejátszó HUD)",
-      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.24-beta.ipa",
-      "size": 3006264,
+      "versionDescription": "StreamHub v0.0.25-beta: Lapozható 4-filmes Hero sáv, átlátszó ragadós galéria fejléc, sima fotó hero-animáció és képen húzható lapozás",
+      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.25-beta.ipa",
+      "size": 3072306,
       "versions": [
+        {
+          "version": "0.0.25-beta",
+          "buildVersion": "25",
+          "date": "2026-12-20",
+          "localizedDescription": "StreamHub v0.0.25-beta: Lapozható 4-filmes Hero sáv, átlátszó ragadós galéria fejléc, sima fotó hero-animáció és képen húzható lapozás",
+          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.25-beta.ipa",
+          "size": 3072306,
+          "sha256": "24c0ae6bc8f57faadab5a22d083b3adb9884512bc7dbe6d0db25464ac2acfb4c",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.24-beta",
           "buildVersion": "24",
@@ -65,16 +75,6 @@
           "size": 2643559,
           "sha256": "7aa22a658b2f54b462601af9b3aea66f650660b465b6a46795fd706ebb63c818",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.20",
-          "buildVersion": "20",
-          "date": "2026-12-20",
-          "localizedDescription": "Add automated SideStore source.json release feed publishing",
-          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.20.ipa",
-          "size": 2482944,
-          "sha256": "7c2680359de8753ce3c1920d0e3167d03c6633dc6e3c805d40edf54b2fd6e7a7",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -89,6 +89,15 @@
     }
   ],
   "news": [
+    {
+      "identifier": "streamhub-v0.0.25-beta",
+      "title": "StreamHub v0.0.25-beta megjelent",
+      "caption": "StreamHub v0.0.25-beta: Lapozható 4-filmes Hero sáv, átlátszó ragadós galéria fejléc, sima fotó hero-animáció és képen húzható lapozás",
+      "date": "2026-12-20",
+      "tintColor": "#00ADB5",
+      "appID": "com.streamhub.app",
+      "notify": true
+    },
     {
       "identifier": "streamhub-v0.0.24-beta",
       "title": "StreamHub v0.0.24-beta megjelent",
