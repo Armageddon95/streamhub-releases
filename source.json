@@ -1,0 +1,62 @@
+{
+  "name": "StreamHub",
+  "subtitle": "Saját StreamHub natív iOS & iPadOS alkalmazás",
+  "description": "Hivatalos kiadási csatorna a StreamHub (Dark Glass / Liquid Glass) iPadOS és iOS klienshez.",
+  "identifier": "com.streamhub.source",
+  "sourceURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/AppIcon.png",
+  "headerURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/AppIcon.png",
+  "tintColor": "#00ADB5",
+  "featuredApps": [
+    "com.streamhub.app"
+  ],
+  "apps": [
+    {
+      "name": "StreamHub",
+      "bundleIdentifier": "com.streamhub.app",
+      "developerName": "Armageddon95",
+      "category": "entertainment",
+      "subtitle": "Natív Dark Glass média-, fotó- és fájlkezelő kliens",
+      "localizedDescription": "Natív Swift + SwiftUI StreamHub kliens iPhone-ra és iPad-re: filmek, sorozatok, HLS/Direct videólejátszó, PWA-hű fotórács és idővonal, felhős fájlkezelő, audiólejátszó, torrentek és admin eszközök.",
+      "iconURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/AppIcon.png",
+      "tintColor": "#00ADB5",
+      "version": "0.0.20",
+      "versionDate": "2026-12-20",
+      "versionDescription": "PWA-hű 1:1 fotórács, nagyobb iPad filmadatlap és teljes Dark Glass felület.",
+      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.20.ipa",
+      "size": 2482944,
+      "versions": [
+        {
+          "version": "0.0.20",
+          "buildVersion": "20",
+          "date": "2026-12-20",
+          "localizedDescription": "PWA-hű 1:1 fotórács, nagyobb iPad filmadatlap és teljes Dark Glass felület.",
+          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.20.ipa",
+          "size": 2482944,
+          "sha256": "78094ce7d9bc3ebad9400ced0bc2c849e35f134c0bfd16d2df1acf5150a64439",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "A StreamHub a helyi hálózaton lévő szerveredhez kapcsolódik a média és fájlok eléréséhez.",
+          "NSPhotoLibraryUsageDescription": "A StreamHub a kiválasztott fotók és videók feltöltéséhez kér hozzáférést a galériádhoz.",
+          "NSPhotoLibraryAddUsageDescription": "A StreamHub a letöltött fotók és videók mentéséhez kér hozzáférést a galériádhoz.",
+          "NSLocationWhenInUseUsageDescription": "A térképes helyszínnézet használatához opcionális helyhozzáférés."
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "identifier": "streamhub-v0.0.20",
+      "title": "StreamHub v0.0.20 megjelent",
+      "caption": "PWA-hű 1:1 fotórács, nagyobb iPad filmadatlap és teljes Dark Glass felület.",
+      "date": "2026-12-20",
+      "tintColor": "#00ADB5",
+      "appID": "com.streamhub.app",
+      "notify": true
+    }
+  ]
+}
