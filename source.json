@@ -20,12 +20,22 @@
       "localizedDescription": "Natív Swift + SwiftUI StreamHub kliens iPhone-ra és iPad-re: filmek, sorozatok, HLS/Direct videólejátszó, PWA-hű fotórács és idővonal, felhős fájlkezelő, audiólejátszó, torrentek és admin eszközök.",
       "iconURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/AppIcon.png",
       "tintColor": "#00ADB5",
-      "version": "0.0.26-beta",
+      "version": "0.0.27-beta",
       "versionDate": "2026-12-20",
-      "versionDescription": "StreamHub v0.0.26-beta: Adaptív iPad Master-Detail Letöltések, középre igazított 4+1 Liquid Glass menüsáv és javított Fotók albumkártyák (cardBorder fix)",
-      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.26-beta.ipa",
-      "size": 3251512,
+      "versionDescription": "StreamHub v0.0.27-beta: Natív iOS 26 Liquid Glass alsó menüsáv visszaállítása, videólejátszáskor rejtőző alsó sáv és nagyításkor eltűnő vezérlők",
+      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.27-beta.ipa",
+      "size": 3255886,
       "versions": [
+        {
+          "version": "0.0.27-beta",
+          "buildVersion": "27",
+          "date": "2026-12-20",
+          "localizedDescription": "StreamHub v0.0.27-beta: Natív iOS 26 Liquid Glass alsó menüsáv visszaállítása, videólejátszáskor rejtőző alsó sáv és nagyításkor eltűnő vezérlők",
+          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.27-beta.ipa",
+          "size": 3255886,
+          "sha256": "d10ef1abbe53fbcc6e4d288d8b95bd17cd464bce47e8ed071c5eb1a571ad7237",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.26-beta",
           "buildVersion": "26",
@@ -65,16 +75,6 @@
           "size": 2718587,
           "sha256": "d1ccc6d452bc2bbb68c71dce43af731480879b1047aa50592863cd51e19f1a64",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.22",
-          "buildVersion": "22",
-          "date": "2026-12-20",
-          "localizedDescription": "StreamHub v0.0.22: Bottom Liquid Glass dock on iPad/iPhone with dark/light toggle, full-screen Lightbox hiding chrome, smooth fitted hero zoom, working X close buttons",
-          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.22.ipa",
-          "size": 2655782,
-          "sha256": "da6e1d475f630f9ee4bd4b3c4f7f327f15cec468ae7fb3b99734af31e7b9a001",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -89,6 +89,15 @@
     }
   ],
   "news": [
+    {
+      "identifier": "streamhub-v0.0.27-beta",
+      "title": "StreamHub v0.0.27-beta megjelent",
+      "caption": "StreamHub v0.0.27-beta: Natív iOS 26 Liquid Glass alsó menüsáv visszaállítása, videólejátszáskor rejtőző alsó sáv és nagyításkor eltűnő vezérlők",
+      "date": "2026-12-20",
+      "tintColor": "#00ADB5",
+      "appID": "com.streamhub.app",
+      "notify": true
+    },
     {
       "identifier": "streamhub-v0.0.26-beta",
       "title": "StreamHub v0.0.26-beta megjelent",
