@@ -20,12 +20,22 @@
       "localizedDescription": "Natív Swift + SwiftUI StreamHub kliens iPhone-ra és iPad-re: filmek, sorozatok, HLS/Direct videólejátszó, PWA-hű fotórács és idővonal, felhős fájlkezelő, audiólejátszó, torrentek és admin eszközök.",
       "iconURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/AppIcon.png",
       "tintColor": "#00ADB5",
-      "version": "0.0.29-beta",
-      "versionDate": "2026-12-20",
-      "versionDescription": "StreamHub v0.0.29-beta: Offline letöltés javítása (nyers /stream végpont, szigorú >=1 MB és MIME validáció, redirect auth, automatikus sérült fájl takarítás)",
-      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.29-beta.ipa",
-      "size": 3575273,
+      "version": "0.0.30-beta",
+      "versionDate": "2026-12-21",
+      "versionDescription": "StreamHub v0.0.30-beta: Offline MKV lejátszás VLCKit 4.0.0-b1 hibrid motorral és MovieDetailView iPad gomb-térköz javítása",
+      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.30-beta.ipa",
+      "size": 22196464,
       "versions": [
+        {
+          "version": "0.0.30-beta",
+          "buildVersion": "30",
+          "date": "2026-12-21",
+          "localizedDescription": "StreamHub v0.0.30-beta: Offline MKV lejátszás VLCKit 4.0.0-b1 hibrid motorral és MovieDetailView iPad gomb-térköz javítása",
+          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.30-beta.ipa",
+          "size": 22196464,
+          "sha256": "56e7d9fc0da560aac6b96c7333d3bba7c08256771a4d539ed245384aac52607e",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.29-beta",
           "buildVersion": "29",
@@ -65,16 +75,6 @@
           "size": 3251512,
           "sha256": "16252800c426f10995e4ed2963f3975a3f33ea055d1932b506cce816f38af088",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.25-beta",
-          "buildVersion": "25",
-          "date": "2026-12-20",
-          "localizedDescription": "StreamHub v0.0.25-beta: Lapozható 4-filmes Hero sáv, átlátszó ragadós galéria fejléc, sima fotó hero-animáció és képen húzható lapozás",
-          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.25-beta.ipa",
-          "size": 3072306,
-          "sha256": "24c0ae6bc8f57faadab5a22d083b3adb9884512bc7dbe6d0db25464ac2acfb4c",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -89,6 +89,15 @@
     }
   ],
   "news": [
+    {
+      "identifier": "streamhub-v0.0.30-beta",
+      "title": "StreamHub v0.0.30-beta megjelent",
+      "caption": "StreamHub v0.0.30-beta: Offline MKV lejátszás VLCKit 4.0.0-b1 hibrid motorral és MovieDetailView iPad gomb-térköz javítása",
+      "date": "2026-12-21",
+      "tintColor": "#00ADB5",
+      "appID": "com.streamhub.app",
+      "notify": true
+    },
     {
       "identifier": "streamhub-v0.0.29-beta",
       "title": "StreamHub v0.0.29-beta megjelent",
@@ -165,15 +174,6 @@
       "identifier": "streamhub-v0.0.21",
       "title": "StreamHub v0.0.21 megjelent",
       "caption": "StreamHub v0.0.21: Rename generic Label parameter to MenuLabel in MovieDetailView",
-      "date": "2026-12-20",
-      "tintColor": "#00ADB5",
-      "appID": "com.streamhub.app",
-      "notify": true
-    },
-    {
-      "identifier": "streamhub-v0.0.20",
-      "title": "StreamHub v0.0.20 megjelent",
-      "caption": "Add automated SideStore source.json release feed publishing",
       "date": "2026-12-20",
       "tintColor": "#00ADB5",
       "appID": "com.streamhub.app",
