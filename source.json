@@ -20,12 +20,22 @@
       "localizedDescription": "Natív Swift + SwiftUI StreamHub kliens iPhone-ra és iPad-re: filmek, sorozatok, HLS/Direct videólejátszó, PWA-hű fotórács és idővonal, felhős fájlkezelő, audiólejátszó, torrentek és admin eszközök.",
       "iconURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/AppIcon.png",
       "tintColor": "#00ADB5",
-      "version": "0.0.32-beta",
+      "version": "0.0.33-beta",
       "versionDate": "2026-12-21",
-      "versionDescription": "StreamHub v0.0.32-beta: Fotók pontos hero visszakicsinyítés (.global), ujjhúzásos tömeges kijelölés/levétel és teljes méretű sticky fejléc alcímmel",
-      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.32-beta.ipa",
-      "size": 23090341,
+      "versionDescription": "StreamHub v0.0.33-beta: Galéria görgetés helyreállítása (natív UIKit swipe kijelölés), nyitó animáció fekete négyzet és utánmozdulás javítása",
+      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.33-beta.ipa",
+      "size": 23090630,
       "versions": [
+        {
+          "version": "0.0.33-beta",
+          "buildVersion": "33",
+          "date": "2026-12-21",
+          "localizedDescription": "StreamHub v0.0.33-beta: Galéria görgetés helyreállítása (natív UIKit swipe kijelölés), nyitó animáció fekete négyzet és utánmozdulás javítása",
+          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.33-beta.ipa",
+          "size": 23090630,
+          "sha256": "1c1cb851d33629d6c538ebc0ae4fb6b94986a0ceee6bdc820ad52b43a76974f7",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.32-beta",
           "buildVersion": "32",
@@ -65,16 +75,6 @@
           "size": 3575273,
           "sha256": "7dec17acf5ea540d5a6782df3ee114b5237d1544c594d67e29e3d5fbcf63eb79",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.28-beta",
-          "buildVersion": "28",
-          "date": "2026-12-20",
-          "localizedDescription": "StreamHub v0.0.28-beta: Natív iOS Offline letöltés és lejátszás, tárhelykezelő a Beállításokban, kompakt MediaDetailView gombok és 16:9 epizódok",
-          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.28-beta.ipa",
-          "size": 3527418,
-          "sha256": "77730208c6064577c34de08f9befe2cf4a4188a12ddf70912fa8f164ffd17a99",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -89,6 +89,15 @@
     }
   ],
   "news": [
+    {
+      "identifier": "streamhub-v0.0.33-beta",
+      "title": "StreamHub v0.0.33-beta megjelent",
+      "caption": "StreamHub v0.0.33-beta: Galéria görgetés helyreállítása (natív UIKit swipe kijelölés), nyitó animáció fekete négyzet és utánmozdulás javítása",
+      "date": "2026-12-21",
+      "tintColor": "#00ADB5",
+      "appID": "com.streamhub.app",
+      "notify": true
+    },
     {
       "identifier": "streamhub-v0.0.32-beta",
       "title": "StreamHub v0.0.32-beta megjelent",
@@ -165,15 +174,6 @@
       "identifier": "streamhub-v0.0.24-beta",
       "title": "StreamHub v0.0.24-beta megjelent",
       "caption": "StreamHub v0.0.24-beta: Teljes Stitch OLED & Liquid Glass redesign (4+1 navigáció, új Filmek/Fotók/Fájlok/Letöltések/Lejátszó HUD)",
-      "date": "2026-12-20",
-      "tintColor": "#00ADB5",
-      "appID": "com.streamhub.app",
-      "notify": true
-    },
-    {
-      "identifier": "streamhub-v0.0.23",
-      "title": "StreamHub v0.0.23 megjelent",
-      "caption": "StreamHub v0.0.23: Left-aligned sticky scroll headers on all tabs, native iOS Liquid Glass dock with draggable finger-tracking lens bubble",
       "date": "2026-12-20",
       "tintColor": "#00ADB5",
       "appID": "com.streamhub.app",
