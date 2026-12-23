@@ -20,12 +20,22 @@
       "localizedDescription": "Natív Swift + SwiftUI StreamHub kliens iPhone-ra és iPad-re: filmek, sorozatok, HLS/Direct videólejátszó, PWA-hű fotórács és idővonal, felhős fájlkezelő, audiólejátszó, torrentek és admin eszközök.",
       "iconURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/AppIcon.png",
       "tintColor": "#00ADB5",
-      "version": "0.0.37-beta",
+      "version": "0.0.38-beta",
       "versionDate": "2026-12-23",
-      "versionDescription": "fix(photos): UIKit UICollectionView centered filmstrip with instant bidirectional sync (v0.0.37-beta)",
-      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.37-beta.ipa",
-      "size": 23398361,
+      "versionDescription": "feat(photos): dedicated iPad Lightbox layout with compact filmstrip and Apple Pencil PhotoEditorView (v0.0.38-beta)",
+      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.38-beta.ipa",
+      "size": 23567961,
       "versions": [
+        {
+          "version": "0.0.38-beta",
+          "buildVersion": "38",
+          "date": "2026-12-23",
+          "localizedDescription": "feat(photos): dedicated iPad Lightbox layout with compact filmstrip and Apple Pencil PhotoEditorView (v0.0.38-beta)",
+          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.38-beta.ipa",
+          "size": 23567961,
+          "sha256": "315eae6c2cdf908adeba2a68aadfe9950d36ee0f17142551a488d1d021f51118",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.37-beta",
           "buildVersion": "37",
@@ -65,16 +75,6 @@
           "size": 23211444,
           "sha256": "d101c3d7a50b8a3f47b5d7841eba39a4ee6e2b5781b796b871f9582c8a092fce",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.33-beta",
-          "buildVersion": "33",
-          "date": "2026-12-21",
-          "localizedDescription": "StreamHub v0.0.33-beta: Galéria görgetés helyreállítása (natív UIKit swipe kijelölés), nyitó animáció fekete négyzet és utánmozdulás javítása",
-          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.33-beta.ipa",
-          "size": 23090630,
-          "sha256": "1c1cb851d33629d6c538ebc0ae4fb6b94986a0ceee6bdc820ad52b43a76974f7",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -89,6 +89,15 @@
     }
   ],
   "news": [
+    {
+      "identifier": "streamhub-v0.0.38-beta",
+      "title": "StreamHub v0.0.38-beta megjelent",
+      "caption": "feat(photos): dedicated iPad Lightbox layout with compact filmstrip and Apple Pencil PhotoEditorView (v0.0.38-beta)",
+      "date": "2026-12-23",
+      "tintColor": "#00ADB5",
+      "appID": "com.streamhub.app",
+      "notify": true
+    },
     {
       "identifier": "streamhub-v0.0.37-beta",
       "title": "StreamHub v0.0.37-beta megjelent",
@@ -165,15 +174,6 @@
       "identifier": "streamhub-v0.0.29-beta",
       "title": "StreamHub v0.0.29-beta megjelent",
       "caption": "StreamHub v0.0.29-beta: Offline letöltés javítása (nyers /stream végpont, szigorú >=1 MB és MIME validáció, redirect auth, automatikus sérült fájl takarítás)",
-      "date": "2026-12-20",
-      "tintColor": "#00ADB5",
-      "appID": "com.streamhub.app",
-      "notify": true
-    },
-    {
-      "identifier": "streamhub-v0.0.28-beta",
-      "title": "StreamHub v0.0.28-beta megjelent",
-      "caption": "StreamHub v0.0.28-beta: Natív iOS Offline letöltés és lejátszás, tárhelykezelő a Beállításokban, kompakt MediaDetailView gombok és 16:9 epizódok",
       "date": "2026-12-20",
       "tintColor": "#00ADB5",
       "appID": "com.streamhub.app",
