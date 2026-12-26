@@ -20,12 +20,22 @@
       "localizedDescription": "Natív Swift + SwiftUI StreamHub kliens iPhone-ra és iPad-re: filmek, sorozatok, HLS/Direct videólejátszó, PWA-hű fotórács és idővonal, felhős fájlkezelő, audiólejátszó, torrentek és admin eszközök.",
       "iconURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/AppIcon.png",
       "tintColor": "#00ADB5",
-      "version": "0.0.39-beta",
+      "version": "0.0.40-beta",
       "versionDate": "2026-12-26",
-      "versionDescription": "feat(movies): HBO Max crossfade hero carousel and left category drawer menu (v0.0.39-beta)",
-      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.39-beta.ipa",
-      "size": 23610822,
+      "versionDescription": "fix(movies): real-time iOS 18+/26 crossfade hero pager, crisp white text, and synced indicator dots (v0.0.40-beta)",
+      "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.40-beta.ipa",
+      "size": 23616734,
       "versions": [
+        {
+          "version": "0.0.40-beta",
+          "buildVersion": "40",
+          "date": "2026-12-26",
+          "localizedDescription": "fix(movies): real-time iOS 18+/26 crossfade hero pager, crisp white text, and synced indicator dots (v0.0.40-beta)",
+          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.40-beta.ipa",
+          "size": 23616734,
+          "sha256": "e4149e42de29f33f37778a4297efdef7b54d9d31bad06b6af4c40083267f1172",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.39-beta",
           "buildVersion": "39",
@@ -65,16 +75,6 @@
           "size": 23399564,
           "sha256": "b6859afcba1ccfb5c047511e97942ed3b9384722ff3357425725c839e5d6d6ec",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.35-beta",
-          "buildVersion": "35",
-          "date": "2026-12-22",
-          "localizedDescription": "feat(files): tablet landscape Explorer sidebar with disk usage bars and navigation toolbar (v0.0.35-beta)",
-          "downloadURL": "https://raw.githubusercontent.com/Armageddon95/streamhub-releases/main/ipa/StreamHub-v0.0.35-beta.ipa",
-          "size": 23385140,
-          "sha256": "86649c9f0b8065ae2497a185cf3711f9fbf39666b2182abc08ae7df4b966f175",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -89,6 +89,15 @@
     }
   ],
   "news": [
+    {
+      "identifier": "streamhub-v0.0.40-beta",
+      "title": "StreamHub v0.0.40-beta megjelent",
+      "caption": "fix(movies): real-time iOS 18+/26 crossfade hero pager, crisp white text, and synced indicator dots (v0.0.40-beta)",
+      "date": "2026-12-26",
+      "tintColor": "#00ADB5",
+      "appID": "com.streamhub.app",
+      "notify": true
+    },
     {
       "identifier": "streamhub-v0.0.39-beta",
       "title": "StreamHub v0.0.39-beta megjelent",
@@ -165,15 +174,6 @@
       "identifier": "streamhub-v0.0.31-beta",
       "title": "StreamHub v0.0.31-beta megjelent",
       "caption": "StreamHub v0.0.31-beta: Videólejátszó HUD visszahozása koppintásra (VLCKit/AVPlayer tap-réteg) és eredeti StreamHub alkalmazásikon",
-      "date": "2026-12-21",
-      "tintColor": "#00ADB5",
-      "appID": "com.streamhub.app",
-      "notify": true
-    },
-    {
-      "identifier": "streamhub-v0.0.30-beta",
-      "title": "StreamHub v0.0.30-beta megjelent",
-      "caption": "StreamHub v0.0.30-beta: Offline MKV lejátszás VLCKit 4.0.0-b1 hibrid motorral és MovieDetailView iPad gomb-térköz javítása",
       "date": "2026-12-21",
       "tintColor": "#00ADB5",
       "appID": "com.streamhub.app",
